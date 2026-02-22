@@ -3,7 +3,6 @@ import { createRoot } from 'react-dom/client'
 import { ConfigProvider, App as AntApp } from 'antd';
 import ruRU from 'antd/locale/ru_RU';
 import SignUpPage from './pages/SignUp/SignUpPage';
-import './index.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
